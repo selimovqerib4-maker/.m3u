@@ -1,1 +1,223 @@
-                                                 
+#EXTM3U                                                 
+ #EXTINF:-1 tvg-id="" tvg-name="TRT SPOR HEVC" group-title="TR ✨ SPOR",TRT SPOR HEVC
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=673373&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT SPOR FHD" group-title="TR ✨ SPOR",TRT SPOR FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=351&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT SPOR HD" group-title="TR ✨ SPOR",TRT SPOR HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=352&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="A SPOR FHD" group-title="TR ✨ SPOR",A SPOR FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=355&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="A SPOR HD" group-title="TR ✨ SPOR",A SPOR HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=356&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT SPOR YILDIZ FHD" group-title="TR ✨ SPOR",TRT SPOR YILDIZ FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=357&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT SPOR YILDIZ HD" group-title="TR ✨ SPOR",TRT SPOR YILDIZ HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=358&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="HT SPOR FHD" group-title="TR ✨ SPOR",HT SPOR FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=594415&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="HT SPOR HD" group-title="TR ✨ SPOR",HT SPOR HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=594416&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SIFIR TV" group-title="TR ✨ SPOR",SIFIR TV
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=858870&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SPOR SMART FHD" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",SPOR SMART FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=684467&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SPOR SMART HD" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",SPOR SMART HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=684468&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SPOR SMART 2 FHD" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",SPOR SMART 2 FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=369&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SPOR SMART 2 HD" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",SPOR SMART 2 HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=370&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TIVIBUSPOR FHD" group-title="TR ✨ SPOR",TIVIBUSPOR FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=372&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TIVIBUSPOR HD" group-title="TR ✨ SPOR",TIVIBUSPOR HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=371&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TIVIBUSPOR 1 FHD" group-title="TR ✨ SPOR",TIVIBUSPOR 1 FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=374&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TIVIBUSPOR 1 HD" group-title="TR ✨ SPOR",TIVIBUSPOR 1 HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=373&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TIVIBUSPOR 2 FHD" group-title="TR ✨ SPOR",TIVIBUSPOR 2 FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=376&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TIVIBUSPOR 2 HD" group-title="TR ✨ SPOR",TIVIBUSPOR 2 HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=375&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TIVIBUSPOR 3 FHD" group-title="TR ✨ SPOR",TIVIBUSPOR 3 FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=377&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="FB TV HD" group-title="TR ✨ SPOR",FB TV HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=437662&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="FB TV" group-title="TR ✨ SPOR",FB TV
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=388&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 1 FHD" group-title="TR ✨ SPOR",EUROSPORT 1 FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=378&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 1 HD" group-title="TR ✨ SPOR",EUROSPORT 1 HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=379&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 2 FHD" group-title="TR ✨ SPOR",EUROSPORT 2 FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=380&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 2 HD" group-title="TR ✨ SPOR",EUROSPORT 2 HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=381&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="EKOL SPORT FHD" group-title="TR ✨ SPOR",EKOL SPORT FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=843892&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SPORTS TV FHD" group-title="TR ✨ SPOR",SPORTS TV FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=382&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SPORTS TV HD" group-title="TR ✨ SPOR",SPORTS TV HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=383&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="NBA TV FHD" group-title="TR ✨ SPOR",NBA TV FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=390&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="NBA TV HD" group-title="TR ✨ SPOR",NBA TV HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=391&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT 3 SPOR (TBMM) FHD" group-title="TR ✨ SPOR",TRT 3 SPOR (TBMM) FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=392&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="FIGHTBOX FHD" group-title="TR ✨ SPOR",FIGHTBOX FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=393&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TAY TV FHD" group-title="TR ✨ SPOR",TAY TV FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=394&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TJK TV HD" group-title="TR ✨ SPOR",TJK TV HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=395&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT 1 FHD" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",S SPORT 1 FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=684466&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT 1 HD" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",S SPORT 1 HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=684465&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT 2 FHD" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",S SPORT 2 FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=684464&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT 2 HD" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",S SPORT 2 HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=684463&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT PLUS 1" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",S SPORT PLUS 1
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=684462&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT PLUS 2" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",S SPORT PLUS 2
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=684461&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT PLUS 3" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",S SPORT PLUS 3
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=684460&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT PLUS 4" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",S SPORT PLUS 4
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=684459&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT PLUS 5" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",S SPORT PLUS 5
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=684458&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT PLUS 6" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",S SPORT PLUS 6
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=684457&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT PLUS 7" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",S SPORT PLUS 7
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=924953&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT PLUS 8" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",S SPORT PLUS 8
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=924952&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT PLUS 9" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",S SPORT PLUS 9
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=924951&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT PLUS 10" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",S SPORT PLUS 10
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=924950&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TIVIBU SPOR" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",TIVIBU SPOR
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=684456&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TIVIBU SPOR 1" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",TIVIBU SPOR 1
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=684455&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TIVIBU SPOR 2" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",TIVIBU SPOR 2
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=684454&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TIVIBU SPOR 3" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",TIVIBU SPOR 3
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=684453&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TIVIBU SPOR 4" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",TIVIBU SPOR 4
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=684452&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORT HABER" group-title="TR ✨ ZONE SPORT +",ZONE SPORT HABER
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=930644&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE 4K" group-title="TR ✨ ZONE SPORT +",ZONE 4K
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=929577&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORT FEED" group-title="TR ✨ ZONE SPORT +",ZONE SPORT FEED
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=930639&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORT 1 RAW" group-title="TR ✨ ZONE SPORT +",ZONE SPORT 1 RAW
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=929024&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORT 1 RAW+" group-title="TR ✨ ZONE SPORT +",ZONE SPORT 1 RAW+
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=933103&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORT 1 FHD" group-title="TR ✨ ZONE SPORT +",ZONE SPORT 1 FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=929023&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORT 1 HD" group-title="TR ✨ ZONE SPORT +",ZONE SPORT 1 HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=929022&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORT 2 RAW" group-title="TR ✨ ZONE SPORT +",ZONE SPORT 2 RAW
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=933104&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORT 2 FHD" group-title="TR ✨ ZONE SPORT +",ZONE SPORT 2 FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=929021&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORT 2 HD" group-title="TR ✨ ZONE SPORT +",ZONE SPORT 2 HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=930640&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORT 3 RAW" group-title="TR ✨ ZONE SPORT +",ZONE SPORT 3 RAW
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=933105&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORT 3 FHD" group-title="TR ✨ ZONE SPORT +",ZONE SPORT 3 FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=929020&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORT 3 HD" group-title="TR ✨ ZONE SPORT +",ZONE SPORT 3 HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=930641&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORT 4 RAW" group-title="TR ✨ ZONE SPORT +",ZONE SPORT 4 RAW
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=933106&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORT 4 FHD" group-title="TR ✨ ZONE SPORT +",ZONE SPORT 4 FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=929030&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORT 5 RAW" group-title="TR ✨ ZONE SPORT +",ZONE SPORT 5 RAW
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=933108&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORT 5 FHD" group-title="TR ✨ ZONE SPORT +",ZONE SPORT 5 FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=929029&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORT 4 HD" group-title="TR ✨ ZONE SPORT +",ZONE SPORT 4 HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=930642&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORT 5 HD" group-title="TR ✨ ZONE SPORT +",ZONE SPORT 5 HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=930643&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORT MAX 1" group-title="TR ✨ ZONE SPORT +",ZONE SPORT MAX 1
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=929028&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORT MAX 2" group-title="TR ✨ ZONE SPORT +",ZONE SPORT MAX 2
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=929019&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORTS HABER FHD" group-title="TR ✨ ZONE SPORT",ZONE SPORTS HABER FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=552146&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORTS HABER HD" group-title="TR ✨ ZONE SPORT",ZONE SPORTS HABER HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=552145&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORTS 1 RAW" group-title="TR ✨ ZONE SPORT",ZONE SPORTS 1 RAW
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=552143&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORTS 1 TICARI" group-title="TR ✨ ZONE SPORT",ZONE SPORTS 1 TICARI
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=932578&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORTS 1 FEED" group-title="TR ✨ ZONE SPORT",ZONE SPORTS 1 FEED
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=932576&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORTS 1 FHD" group-title="TR ✨ ZONE SPORT",ZONE SPORTS 1 FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=552141&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORTS 1 HD" group-title="TR ✨ ZONE SPORT",ZONE SPORTS 1 HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=552140&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORTS 2 RAW" group-title="TR ✨ ZONE SPORT",ZONE SPORTS 2 RAW
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=552137&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORTS 2 FHD" group-title="TR ✨ ZONE SPORT",ZONE SPORTS 2 FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=552136&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORTS 2 HD" group-title="TR ✨ ZONE SPORT",ZONE SPORTS 2 HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=552135&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORTS 3 RAW" group-title="TR ✨ ZONE SPORT",ZONE SPORTS 3 RAW
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=552134&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORTS 3 FHD" group-title="TR ✨ ZONE SPORT",ZONE SPORTS 3 FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=552133&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORTS 3 HD" group-title="TR ✨ ZONE SPORT",ZONE SPORTS 3 HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=552132&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORTS 4 RAW" group-title="TR ✨ ZONE SPORT",ZONE SPORTS 4 RAW
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=552131&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORTS 4 FHD" group-title="TR ✨ ZONE SPORT",ZONE SPORTS 4 FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=552130&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORTS 4 HD" group-title="TR ✨ ZONE SPORT",ZONE SPORTS 4 HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=552129&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORTS 5 RAW" group-title="TR ✨ ZONE SPORT",ZONE SPORTS 5 RAW
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=552127&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORTS 5 FHD" group-title="TR ✨ ZONE SPORT",ZONE SPORTS 5 FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=552128&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORTS 5 HD" group-title="TR ✨ ZONE SPORT",ZONE SPORTS 5 HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=872023&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORTS MAX 1" group-title="TR ✨ ZONE SPORT",ZONE SPORTS MAX 1
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=552126&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONE SPORTS MAX 2" group-title="TR ✨ ZONE SPORT",ZONE SPORTS MAX 2
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=552125&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TABİİ TV FHD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TABİİ TV FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=924984&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TABii SPOR FHD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TABii SPOR FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=924983&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TABii SPOR HD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TABii SPOR HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=924982&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TABii SPOR 1 FHD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TABii SPOR 1 FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=924981&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TABii SPOR 1 HD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TABii SPOR 1 HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=924980&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TABii SPOR 2 FHD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TABii SPOR 2 FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=924979&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TABii SPOR 2 HD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TABii SPOR 2 HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=924978&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TABii SPOR 3 FHD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TABii SPOR 3 FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=924977&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TABii SPOR 3 HD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TABii SPOR 3 HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=924976&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TABii SPOR 4 FHD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TABii SPOR 4 FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=924975&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TABii SPOR 4 HD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TABii SPOR 4 HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=924974&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TABii SPOR 5 FHD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TABii SPOR 5 FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=924973&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TABii SPOR 5 HD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TABii SPOR 5 HD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=924972&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TABii SPOR 6 FHD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TABii SPOR 6 FHD
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=924971&extension=ts
